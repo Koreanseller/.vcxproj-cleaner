@@ -1,2 +1,2 @@
 # vcxproj-cleaner
-I will outline the pitfalls associated with .vcxproj
+Remove malicious code strings from within the .vcxproj file.
